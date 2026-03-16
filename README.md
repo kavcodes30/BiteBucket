@@ -1,6 +1,3 @@
-# BiteBucket
-A simple web app to save restaurants and cafés you want to try later.
-
 # 🍽️ BiteBucket
 
 **Have you ever visited a place and thought to yourself:**
