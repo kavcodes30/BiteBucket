@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BiteBucket</title>
+
+<link href="style.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+<h1 class="logo">🍔 BiteBucket</h1>
+
+<div class="header-right">
+
+<input type="text" id="searchBar" placeholder="Search places...">
+
+<button id="addPlaceBtn">+ Add Place</button>
+
+</div>
+
+</header>
+
+
+<main>
+
+<section class="dashboard">
+
+<h2>Saved Places</h2>
+
+<div id="placesContainer" class="card-container"></div>
+
+</section>
+
+
+<section class="visited-section">
+
+<h2>Visited Places</h2>
+
+<div id="visitedContainer" class="card-container"></div>
+
+</section>
+
+</main>
+
+
+
+<!-- ADD PLACE MODAL -->
+
+<div id="modal" class="modal">
+
+<div class="modal-content">
+
+<h2>Add New Place</h2>
+
+<form id="placeForm">
+
+<input type="text" id="name" placeholder="Place Name" required>
+
+<input type="text" id="address" placeholder="Address">
+
+<input type="text" id="phone" placeholder="Contact Number">
+
+<input type="text" id="dish" placeholder="Special Dish">
+
+<textarea id="notes" placeholder="Notes"></textarea>
+
+<select id="category">
+
+<option value="Restaurant">Restaurant</option>
+<option value="Cafe">Cafe</option>
+<option value="Street Food">Street Food</option>
+<option value="Tourist Spot">Tourist Spot</option>
+
+</select>
+
+<select id="priority">
+
+<option value="Must Try">Must Try</option>
+<option value="Maybe">Maybe</option>
+<option value="Low">Low Priority</option>
+
+</select>
+
+<button type="submit">Save Place</button>
+
+</form>
+
+</div>
+
+</div>
+
+
+<div id="toast"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
